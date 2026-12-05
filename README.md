@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="project-screenshots/screenshot-4.png alt="World Cup 2022" width="1000" />
+  <img src="project-screenshots/screenshot-4.png" alt="World Cup 2022" width="1000" />
 </p>
 
 <p align="center">
