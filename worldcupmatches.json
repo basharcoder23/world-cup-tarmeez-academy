@@ -1,0 +1,349 @@
+{
+  "tournament": "FIFA World Cup Qatar 2022",
+  "stage": "Group Stage",
+  "matches": [
+    {
+      "group": "Group A",
+      "date": "2022-11-20",
+      "homeTeam": {"name": "Qatar", "code": "QAT", "score": 0},
+      "awayTeam": {"name": "Ecuador", "code": "ECU", "score": 2},
+      "status": "finished"
+    },
+    {
+      "group": "Group A",
+      "date": "2022-11-21",
+      "homeTeam": {"name": "Senegal", "code": "SEN", "score": 0},
+      "awayTeam": {"name": "Netherlands", "code": "NED", "score": 2},
+      "status": "finished"
+    },
+    {
+      "group": "Group A",
+      "date": "2022-11-25",
+      "homeTeam": {"name": "Qatar", "code": "QAT", "score": 1},
+      "awayTeam": {"name": "Senegal", "code": "SEN", "score": 3},
+      "status": "finished"
+    },
+    {
+      "group": "Group A",
+      "date": "2022-11-25",
+      "homeTeam": {"name": "Netherlands", "code": "NED", "score": 1},
+      "awayTeam": {"name": "Ecuador", "code": "ECU", "score": 1},
+      "status": "finished"
+    },
+    {
+      "group": "Group A",
+      "date": "2022-11-29",
+      "homeTeam": {"name": "Ecuador", "code": "ECU", "score": 1},
+      "awayTeam": {"name": "Senegal", "code": "SEN", "score": 2},
+      "status": "finished"
+    },
+    {
+      "group": "Group A",
+      "date": "2022-11-29",
+      "homeTeam": {"name": "Netherlands", "code": "NED", "score": 2},
+      "awayTeam": {"name": "Qatar", "code": "QAT", "score": 0},
+      "status": "finished"
+    },
+
+    {
+      "group": "Group B",
+      "date": "2022-11-21",
+      "homeTeam": {"name": "England", "code": "ENG", "score": 6},
+      "awayTeam": {"name": "Iran", "code": "IRN", "score": 2},
+      "status": "finished"
+    },
+    {
+      "group": "Group B",
+      "date": "2022-11-21",
+      "homeTeam": {"name": "USA", "code": "USA", "score": 1},
+      "awayTeam": {"name": "Wales", "code": "WAL", "score": 1},
+      "status": "finished"
+    },
+    {
+      "group": "Group B",
+      "date": "2022-11-25",
+      "homeTeam": {"name": "Wales", "code": "WAL", "score": 0},
+      "awayTeam": {"name": "Iran", "code": "IRN", "score": 2},
+      "status": "finished"
+    },
+    {
+      "group": "Group B",
+      "date": "2022-11-25",
+      "homeTeam": {"name": "England", "code": "ENG", "score": 0},
+      "awayTeam": {"name": "USA", "code": "USA", "score": 0},
+      "status": "finished"
+    },
+    {
+      "group": "Group B",
+      "date": "2022-11-29",
+      "homeTeam": {"name": "Wales", "code": "WAL", "score": 0},
+      "awayTeam": {"name": "England", "code": "ENG", "score": 3},
+      "status": "finished"
+    },
+    {
+      "group": "Group B",
+      "date": "2022-11-29",
+      "homeTeam": {"name": "Iran", "code": "IRN", "score": 0},
+      "awayTeam": {"name": "USA", "code": "USA", "score": 1},
+      "status": "finished"
+    },
+
+    {
+      "group": "Group C",
+      "date": "2022-11-22",
+      "homeTeam": {"name": "Argentina", "code": "ARG", "score": 1},
+      "awayTeam": {"name": "Saudi Arabia", "code": "KSA", "score": 2},
+      "status": "finished"
+    },
+    {
+      "group": "Group C",
+      "date": "2022-11-22",
+      "homeTeam": {"name": "Mexico", "code": "MEX", "score": 0},
+      "awayTeam": {"name": "Poland", "code": "POL", "score": 0},
+      "status": "finished"
+    },
+    {
+      "group": "Group C",
+      "date": "2022-11-26",
+      "homeTeam": {"name": "Poland", "code": "POL", "score": 2},
+      "awayTeam": {"name": "Saudi Arabia", "code": "KSA", "score": 0},
+      "status": "finished"
+    },
+    {
+      "group": "Group C",
+      "date": "2022-11-26",
+      "homeTeam": {"name": "Argentina", "code": "ARG", "score": 2},
+      "awayTeam": {"name": "Mexico", "code": "MEX", "score": 0},
+      "status": "finished"
+    },
+    {
+      "group": "Group C",
+      "date": "2022-11-30",
+      "homeTeam": {"name": "Poland", "code": "POL", "score": 0},
+      "awayTeam": {"name": "Argentina", "code": "ARG", "score": 2},
+      "status": "finished"
+    },
+    {
+      "group": "Group C",
+      "date": "2022-11-30",
+      "homeTeam": {"name": "Saudi Arabia", "code": "KSA", "score": 1},
+      "awayTeam": {"name": "Mexico", "code": "MEX", "score": 2},
+      "status": "finished"
+    },
+
+    {
+      "group": "Group D",
+      "date": "2022-11-22",
+      "homeTeam": {"name": "Denmark", "code": "DEN", "score": 0},
+      "awayTeam": {"name": "Tunisia", "code": "TUN", "score": 0},
+      "status": "finished"
+    },
+    {
+      "group": "Group D",
+      "date": "2022-11-22",
+      "homeTeam": {"name": "France", "code": "FRA", "score": 4},
+      "awayTeam": {"name": "Australia", "code": "AUS", "score": 1},
+      "status": "finished"
+    },
+    {
+      "group": "Group D",
+      "date": "2022-11-26",
+      "homeTeam": {"name": "Tunisia", "code": "TUN", "score": 0},
+      "awayTeam": {"name": "Australia", "code": "AUS", "score": 1},
+      "status": "finished"
+    },
+    {
+      "group": "Group D",
+      "date": "2022-11-26",
+      "homeTeam": {"name": "France", "code": "FRA", "score": 2},
+      "awayTeam": {"name": "Denmark", "code": "DEN", "score": 1},
+      "status": "finished"
+    },
+    {
+      "group": "Group D",
+      "date": "2022-11-30",
+      "homeTeam": {"name": "Australia", "code": "AUS", "score": 1},
+      "awayTeam": {"name": "Denmark", "code": "DEN", "score": 0},
+      "status": "finished"
+    },
+    {
+      "group": "Group D",
+      "date": "2022-11-30",
+      "homeTeam": {"name": "Tunisia", "code": "TUN", "score": 1},
+      "awayTeam": {"name": "France", "code": "FRA", "score": 0},
+      "status": "finished"
+    },
+
+    {
+      "group": "Group E",
+      "date": "2022-11-23",
+      "homeTeam": {"name": "Germany", "code": "GER", "score": 1},
+      "awayTeam": {"name": "Japan", "code": "JPN", "score": 2},
+      "status": "finished"
+    },
+    {
+      "group": "Group E",
+      "date": "2022-11-23",
+      "homeTeam": {"name": "Spain", "code": "ESP", "score": 7},
+      "awayTeam": {"name": "Costa Rica", "code": "CRC", "score": 0},
+      "status": "finished"
+    },
+    {
+      "group": "Group E",
+      "date": "2022-11-27",
+      "homeTeam": {"name": "Japan", "code": "JPN", "score": 0},
+      "awayTeam": {"name": "Costa Rica", "code": "CRC", "score": 1},
+      "status": "finished"
+    },
+    {
+      "group": "Group E",
+      "date": "2022-11-27",
+      "homeTeam": {"name": "Spain", "code": "ESP", "score": 1},
+      "awayTeam": {"name": "Germany", "code": "GER", "score": 1},
+      "status": "finished"
+    },
+    {
+      "group": "Group E",
+      "date": "2022-12-01",
+      "homeTeam": {"name": "Japan", "code": "JPN", "score": 2},
+      "awayTeam": {"name": "Spain", "code": "ESP", "score": 1},
+      "status": "finished"
+    },
+    {
+      "group": "Group E",
+      "date": "2022-12-01",
+      "homeTeam": {"name": "Costa Rica", "code": "CRC", "score": 2},
+      "awayTeam": {"name": "Germany", "code": "GER", "score": 4},
+      "status": "finished"
+    },
+
+    {
+      "group": "Group F",
+      "date": "2022-11-23",
+      "homeTeam": {"name": "Morocco", "code": "MAR", "score": 0},
+      "awayTeam": {"name": "Croatia", "code": "CRO", "score": 0},
+      "status": "finished"
+    },
+    {
+      "group": "Group F",
+      "date": "2022-11-23",
+      "homeTeam": {"name": "Belgium", "code": "BEL", "score": 1},
+      "awayTeam": {"name": "Canada", "code": "CAN", "score": 0},
+      "status": "finished"
+    },
+    {
+      "group": "Group F",
+      "date": "2022-11-27",
+      "homeTeam": {"name": "Belgium", "code": "BEL", "score": 0},
+      "awayTeam": {"name": "Morocco", "code": "MAR", "score": 2},
+      "status": "finished"
+    },
+    {
+      "group": "Group F",
+      "date": "2022-11-27",
+      "homeTeam": {"name": "Croatia", "code": "CRO", "score": 4},
+      "awayTeam": {"name": "Canada", "code": "CAN", "score": 1},
+      "status": "finished"
+    },
+    {
+      "group": "Group F",
+      "date": "2022-12-01",
+      "homeTeam": {"name": "Croatia", "code": "CRO", "score": 0},
+      "awayTeam": {"name": "Belgium", "code": "BEL", "score": 0},
+      "status": "finished"
+    },
+    {
+      "group": "Group F",
+      "date": "2022-12-01",
+      "homeTeam": {"name": "Canada", "code": "CAN", "score": 1},
+      "awayTeam": {"name": "Morocco", "code": "MAR", "score": 2},
+      "status": "finished"
+    },
+
+    {
+      "group": "Group G",
+      "date": "2022-11-24",
+      "homeTeam": {"name": "Switzerland", "code": "SUI", "score": 1},
+      "awayTeam": {"name": "Cameroon", "code": "CMR", "score": 0},
+      "status": "finished"
+    },
+    {
+      "group": "Group G",
+      "date": "2022-11-24",
+      "homeTeam": {"name": "Brazil", "code": "BRA", "score": 2},
+      "awayTeam": {"name": "Serbia", "code": "SRB", "score": 0},
+      "status": "finished"
+    },
+    {
+      "group": "Group G",
+      "date": "2022-11-28",
+      "homeTeam": {"name": "Cameroon", "code": "CMR", "score": 3},
+      "awayTeam": {"name": "Serbia", "code": "SRB", "score": 3},
+      "status": "finished"
+    },
+    {
+      "group": "Group G",
+      "date": "2022-11-28",
+      "homeTeam": {"name": "Brazil", "code": "BRA", "score": 1},
+      "awayTeam": {"name": "Switzerland", "code": "SUI", "score": 0},
+      "status": "finished"
+    },
+    {
+      "group": "Group G",
+      "date": "2022-12-02",
+      "homeTeam": {"name": "Serbia", "code": "SRB", "score": 2},
+      "awayTeam": {"name": "Switzerland", "code": "SUI", "score": 3},
+      "status": "finished"
+    },
+    {
+      "group": "Group G",
+      "date": "2022-12-02",
+      "homeTeam": {"name": "Cameroon", "code": "CMR", "score": 1},
+      "awayTeam": {"name": "Brazil", "code": "BRA", "score": 0},
+      "status": "finished"
+    },
+
+    {
+      "group": "Group H",
+      "date": "2022-11-24",
+      "homeTeam": {"name": "Uruguay", "code": "URU", "score": 0},
+      "awayTeam": {"name": "South Korea", "code": "KOR", "score": 0},
+      "status": "finished"
+    },
+    {
+      "group": "Group H",
+      "date": "2022-11-24",
+      "homeTeam": {"name": "Portugal", "code": "POR", "score": 3},
+      "awayTeam": {"name": "Ghana", "code": "GHA", "score": 2},
+      "status": "finished"
+    },
+    {
+      "group": "Group H",
+      "date": "2022-11-28",
+      "homeTeam": {"name": "South Korea", "code": "KOR", "score": 2},
+      "awayTeam": {"name": "Ghana", "code": "GHA", "score": 3},
+      "status": "finished"
+    },
+    {
+      "group": "Group H",
+      "date": "2022-11-28",
+      "homeTeam": {"name": "Portugal", "code": "POR", "score": 2},
+      "awayTeam": {"name": "Uruguay", "code": "URU", "score": 0},
+      "status": "finished"
+    },
+    {
+      "group": "Group H",
+      "date": "2022-12-02",
+      "homeTeam": {"name": "South Korea", "code": "KOR", "score": 2},
+      "awayTeam": {"name": "Portugal", "code": "POR", "score": 1},
+      "status": "finished"
+    },
+    {
+      "group": "Group H",
+      "date": "2022-12-02",
+      "homeTeam": {"name": "Ghana", "code": "GHA", "score": 0},
+      "awayTeam": {"name": "Uruguay", "code": "URU", "score": 2},
+      "status": "finished"
+    }
+  ]
+}

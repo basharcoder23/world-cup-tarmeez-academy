@@ -1,0 +1,77 @@
+
+{
+  "groups": [
+    {
+      "name": "Group A",
+      "teams": [
+        { "name": "Netherlands", "code": "NED", "flag": "nl", "wins": 2, "losses": 0, "draws": 1, "points": 7 },
+        { "name": "Senegal", "code": "SEN", "flag": "sn", "wins": 2, "losses": 1, "draws": 0, "points": 6 },
+        { "name": "Ecuador", "code": "ECU", "flag": "ec", "wins": 1, "losses": 1, "draws": 1, "points": 4 },
+        { "name": "Qatar", "code": "QAT", "flag": "qa", "wins": 0, "losses": 3, "draws": 0, "points": 0 }
+      ]
+    },
+    {
+      "name": "Group B",
+      "teams": [
+        { "name": "England", "code": "ENG", "flag": "gb-eng", "wins": 2, "losses": 0, "draws": 1, "points": 7 },
+        { "name": "USA", "code": "USA", "flag": "us", "wins": 1, "losses": 0, "draws": 2, "points": 5 },
+        { "name": "Iran", "code": "IRN", "flag": "ir", "wins": 1, "losses": 2, "draws": 0, "points": 3 },
+        { "name": "Wales", "code": "WAL", "flag": "gb-wls", "wins": 0, "losses": 2, "draws": 1, "points": 1 }
+      ]
+    },
+    {
+      "name": "Group C",
+      "teams": [
+        { "name": "Argentina", "code": "ARG", "flag": "ar", "wins": 2, "losses": 1, "draws": 0, "points": 6 },
+        { "name": "Poland", "code": "POL", "flag": "pl", "wins": 1, "losses": 1, "draws": 1, "points": 4 },
+        { "name": "Mexico", "code": "MEX", "flag": "mx", "wins": 1, "losses": 1, "draws": 1, "points": 4 },
+        { "name": "Saudi Arabia", "code": "KSA", "flag": "sa", "wins": 1, "losses": 2, "draws": 0, "points": 3 }
+      ]
+    },
+    {
+      "name": "Group D",
+      "teams": [
+        { "name": "France", "code": "FRA", "flag": "fr", "wins": 2, "losses": 1, "draws": 0, "points": 6 },
+        { "name": "Australia", "code": "AUS", "flag": "au", "wins": 2, "losses": 1, "draws": 0, "points": 6 },
+        { "name": "Tunisia", "code": "TUN", "flag": "tn", "wins": 1, "losses": 1, "draws": 1, "points": 4 },
+        { "name": "Denmark", "code": "DEN", "flag": "dk", "wins": 0, "losses": 2, "draws": 1, "points": 1 }
+      ]
+    },
+    {
+      "name": "Group E",
+      "teams": [
+        { "name": "Japan", "code": "JPN", "flag": "jp", "wins": 2, "losses": 1, "draws": 0, "points": 6 },
+        { "name": "Spain", "code": "ESP", "flag": "es", "wins": 1, "losses": 1, "draws": 1, "points": 4 },
+        { "name": "Germany", "code": "GER", "flag": "de", "wins": 1, "losses": 1, "draws": 1, "points": 4 },
+        { "name": "Costa Rica", "code": "CRC", "flag": "cr", "wins": 1, "losses": 2, "draws": 0, "points": 3 }
+      ]
+    },
+    {
+      "name": "Group F",
+      "teams": [
+        { "name": "Morocco", "code": "MAR", "flag": "ma", "wins": 2, "losses": 0, "draws": 1, "points": 7 },
+        { "name": "Croatia", "code": "CRO", "flag": "hr", "wins": 1, "losses": 0, "draws": 2, "points": 5 },
+        { "name": "Belgium", "code": "BEL", "flag": "be", "wins": 1, "losses": 1, "draws": 1, "points": 4 },
+        { "name": "Canada", "code": "CAN", "flag": "ca", "wins": 0, "losses": 3, "draws": 0, "points": 0 }
+      ]
+    },
+    {
+      "name": "Group G",
+      "teams": [
+        { "name": "Brazil", "code": "BRA", "flag": "br", "wins": 2, "losses": 1, "draws": 0, "points": 6 },
+        { "name": "Switzerland", "code": "SUI", "flag": "ch", "wins": 2, "losses": 1, "draws": 0, "points": 6 },
+        { "name": "Cameroon", "code": "CMR", "flag": "cm", "wins": 1, "losses": 1, "draws": 1, "points": 4 },
+        { "name": "Serbia", "code": "SRB", "flag": "rs", "wins": 0, "losses": 2, "draws": 1, "points": 1 }
+      ]
+    },
+    {
+      "name": "Group H",
+      "teams": [
+        { "name": "Portugal", "code": "POR", "flag": "pt", "wins": 2, "losses": 1, "draws": 0, "points": 6 },
+        { "name": "South Korea", "code": "KOR", "flag": "kr", "wins": 1, "losses": 1, "draws": 1, "points": 4 },
+        { "name": "Uruguay", "code": "URU", "flag": "uy", "wins": 1, "losses": 1, "draws": 1, "points": 4 },
+        { "name": "Ghana", "code": "GHA", "flag": "gh", "wins": 1, "losses": 2, "draws": 0, "points": 3 }
+      ]
+    }
+  ]
+}
